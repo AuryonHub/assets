@@ -1,0 +1,11 @@
+{
+  "name": "Auryon",
+  "symbol": "ARY",
+  "type": "ERC20",
+  "decimals": 18,
+  "description": "Auryon (ARY) is an ERC-20 token powering a DeFi ecosystem focused on utility, transparency, and community growth.",
+  "website": "https://auryon.app",
+  "explorer": "https://etherscan.io/token/0xBF7080e1C98f4e6bffa5910359e14CEc3BAFF537",
+  "status": "active",
+  "id": "0xBF7080e1C98f4e6bffa5910359e14CEc3BAFF537"
+}
